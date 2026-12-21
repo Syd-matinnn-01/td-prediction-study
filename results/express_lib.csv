@@ -1,0 +1,7 @@
+file,loc,complexFunctions,complexityExcess,maxComplexity,dupLines,densityComplexity,densityDuplication,score,bugFixes,bugFixPer100Loc,parseError
+"response.js","908","8","37","23","7","4.07","0.77","100","97","10.68","false"
+"utils.js","222","4","5","7","0","2.25","0","33.2","13","5.86","false"
+"view.js","161","1","3","8","0","1.86","0","27.4","18","11.18","false"
+"application.js","530","2","6","10","0","1.13","0","16.7","31","5.85","false"
+"request.js","457","2","3","7","0","0.66","0","9.7","26","5.69","false"
+"express.js","64","0","0","0","0","0","0","0","10","15.63","false"
